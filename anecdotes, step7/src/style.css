@@ -1,0 +1,4 @@
+body { font-family: Arial, Helvetica, sans-serif; padding: 20px; }
+.app-container { max-width: 640px; margin: 0 auto; }
+.anecdote-item { border-bottom: 1px solid #ddd; padding: 8px 0; }
+.create-new { margin-top: 20px; }

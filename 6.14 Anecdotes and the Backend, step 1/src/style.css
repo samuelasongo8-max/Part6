@@ -1,0 +1,39 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+  gap: 1rem;
+}
+
+.button-row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.feedback-button {
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #333;
+  border-radius: 0.25rem;
+  background: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.feedback-button:hover {
+  background: #f2f2f2;
+}
+
+.statistics-table {
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+
+.statistics-table td {
+  padding: 0.25rem 0.5rem;
+  text-align: left;
+}

@@ -1,0 +1,32 @@
+.app-container {
+  max-width: 700px;
+  margin: 2rem auto;
+  font-family: system-ui, sans-serif;
+  padding: 0 1rem;
+}
+
+.anecdote-item {
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 0;
+}
+
+.anecdote-item p {
+  margin: 0.25rem 0;
+}
+
+button {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #333;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.create-new {
+  margin-top: 1rem;
+}

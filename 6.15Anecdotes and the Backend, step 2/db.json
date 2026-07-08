@@ -1,0 +1,70 @@
+{
+  "anecdotes": [
+    {
+      "id": "1",
+      "content": "If it hurts, do it more often",
+      "votes": 2
+    },
+    {
+      "id": "2",
+      "content": "Adding manpower to a late software project makes it later!",
+      "votes": 2
+    },
+    {
+      "id": "3",
+      "content": "Debugging is twice as hard as writing the code in the first place.",
+      "votes": 15
+    },
+    {
+      "id": "4",
+      "content": "The only way to go fast, is to go well.",
+      "votes": 2
+    },
+    {
+      "id": "5",
+      "content": "Premature optimization is the root of all evil.",
+      "votes": 2
+    },
+    {
+      "id": "6",
+      "content": "Program testing can be used to show the presence of bugs, but never to show their absence!",
+      "votes": 2
+    },
+    {
+      "content": "hhh",
+      "votes": 2,
+      "id": "-RI9qlHPmc4"
+    },
+    {
+      "content": "creation on the server",
+      "votes": 3,
+      "id": "EfzrfXEKIZs"
+    },
+    {
+      "content": "on server",
+      "votes": 2,
+      "id": "OwJmhRJ9QR0"
+    },
+    {
+      "content": "money",
+      "votes": 2,
+      "id": "K57kU2Hsgx4"
+    },
+    {
+      "content": "uncle",
+      "votes": 8,
+      "id": "euHxLG6N-Ik"
+    },
+    {
+      "content": "dedede",
+      "votes": 2,
+      "id": "PL37s_P9MpY"
+    },
+    {
+      "content": "swedw",
+      "votes": 2,
+      "id": "ko0ocXSaX3c"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,120 @@
+{
+  "anecdotes": [
+    {
+      "id": "1",
+      "content": "If it hurts, do it more often",
+      "votes": 3
+    },
+    {
+      "id": "2",
+      "content": "Adding manpower to a late software project makes it later!",
+      "votes": 8
+    },
+    {
+      "id": "3",
+      "content": "The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time.",
+      "votes": 8
+    },
+    {
+      "id": "4",
+      "content": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+      "votes": 7
+    },
+    {
+      "id": "5",
+      "content": "Premature optimization is the root of all evil.",
+      "votes": 7
+    },
+    {
+      "id": "6",
+      "content": "Debugging is twice as hard as writing the code in the first place.",
+      "votes": 9
+    },
+    {
+      "content": "Vote",
+      "votes": 15,
+      "id": "cHapuu9SMv0"
+    },
+    {
+      "content": "Vote",
+      "votes": 1,
+      "id": "cdb2QwRixhE"
+    },
+    {
+      "content": "amena",
+      "votes": 5,
+      "id": "wU_CizxdOwk"
+    },
+    {
+      "content": "computer",
+      "votes": 10,
+      "id": "ijgBO4F9GbY"
+    },
+    {
+      "content": "doate1",
+      "votes": 1,
+      "id": "lbn3MRjnS5w"
+    },
+    {
+      "content": "TanStack Query is amazing",
+      "votes": 0,
+      "id": "HAr7Q9lwqII"
+    },
+    {
+      "content": "TanStack Query is awesome",
+      "votes": 0,
+      "id": "laeWqcrVtF0"
+    },
+    {
+      "content": "computer",
+      "votes": 0,
+      "id": "sojFx8a3rtQ"
+    },
+    {
+      "content": "TanStack Query is awesome",
+      "votes": 0,
+      "id": "UWAAg6d4jWM"
+    },
+    {
+      "content": "Vote3",
+      "votes": 0,
+      "id": "TPJAMA-1nA8"
+    },
+    {
+      "content": "TanStack Query is awesome",
+      "votes": 0,
+      "id": "tPQ05MWYf20"
+    },
+    {
+      "content": "computer",
+      "votes": 0,
+      "id": "ZU5ZRsHb88g"
+    },
+    {
+      "content": "ass",
+      "votes": 0,
+      "id": "oEe-JNbpeG8"
+    },
+    {
+      "content": "",
+      "votes": 0,
+      "id": "fAe2qHHTESY"
+    },
+    {
+      "content": "",
+      "votes": 3,
+      "id": "A_fVn54jbPo"
+    },
+    {
+      "content": "",
+      "votes": 0,
+      "id": "5INwi6QXB5s"
+    },
+    {
+      "content": "Vote",
+      "votes": 2,
+      "id": "EAP1KmS3a9s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
